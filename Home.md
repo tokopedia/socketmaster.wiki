@@ -1,1 +1,1 @@
-Welcome to the socketmaster wiki!Hello Bug Hunter.
+Welcome to the socketmaster wiki!
